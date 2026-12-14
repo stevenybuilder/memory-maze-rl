@@ -1,0 +1,9 @@
+torch>=2.2,<3
+numpy>=1.26,<2
+sample-factory==2.1.1
+memory-maze==1.0.3
+gym==0.26.2
+gymnasium==0.29.1
+mujoco==3.1.6
+dm-control==1.0.20
+opencv-python<4.12

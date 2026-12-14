@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+train_dir/
+checkpoints/
+*.pth
+*.pt
+.DS_Store
+.ruff_cache/
