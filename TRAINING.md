@@ -24,3 +24,7 @@ done
 ```
 
 In `cores.py`, `gdn` writes immediately and spends the saved queue space on a larger associative matrix. Use `--mem_equal_params=True` for a parameter-matched control. The `ff` policy has no memory. The shared encoder and Sample Factory interface are in `model.py`.
+
+## Reading the results
+
+[returns.csv](returns.csv) contains the retained training summaries for seed 0. Each row records a trailing mean over 100 completed episodes. The two logs have different sampling intervals. These values describe the training policies and should not be treated as independent evaluation episodes. Use `python curve.py path/to/training.log 12` to sample a fresh Sample Factory log.

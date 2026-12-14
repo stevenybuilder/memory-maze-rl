@@ -13,7 +13,7 @@ Both agents trained with asynchronous PPO and V-trace across 96 environments for
 | LSTM | 14.53 | 29,976,576 |
 | Delayed writes | 14.55 | 26,937,344 |
 
-The delayed run logged frames through step 29,992,960. Its last reward reading came earlier. With one seed and different measurement times, the runs show similar returns and provide no evidence of a gain.
+The [recorded returns](returns.csv) come from one seed. The delayed run logged frames through step 29,992,960, after its last reward reading. The two runs ended with similar reported returns at different checkpoints.
 
 ## Run the checks
 
