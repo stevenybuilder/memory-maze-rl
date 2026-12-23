@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="258" viewBox="0 0 1000 258" font-family="Arial, Helvetica, sans-serif">
+<title>Asynchronous training with PPO and V-trace</title>
+<rect width="1000" height="258" fill="#f5f8fb" rx="14"/>
+<text x="28" y="39" font-size="25" font-weight="700" fill="#102945" text-anchor="start">Collect experience and update the policy</text>
+<rect x="26" y="70" width="207" height="84" fill="white" stroke="#cddae6" stroke-width="1.5" rx="9"/>
+<text x="129.5" y="109.0" font-size="18" font-weight="700" fill="#102945" text-anchor="middle">48 workers</text>
+<text x="129.5" y="132.0" font-size="16" font-weight="400" fill="#435d72" text-anchor="middle">2 mazes per worker</text>
+<path d="M233 112h38" fill="none" stroke="#748ea4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M262 107l9 5 -9 5z" fill="#748ea4" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="273" y="70" width="207" height="84" fill="white" stroke="#cddae6" stroke-width="1.5" rx="9"/>
+<text x="376.5" y="109.0" font-size="18" font-weight="700" fill="#102945" text-anchor="middle">96 environments</text>
+<text x="376.5" y="132.0" font-size="16" font-weight="400" fill="#435d72" text-anchor="middle">128-step rollouts</text>
+<path d="M480 112h38" fill="none" stroke="#748ea4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M509 107l9 5 -9 5z" fill="#748ea4" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="520" y="70" width="207" height="84" fill="white" stroke="#cddae6" stroke-width="1.5" rx="9"/>
+<text x="623.5" y="109.0" font-size="18" font-weight="700" fill="#102945" text-anchor="middle">Learner batch</text>
+<text x="623.5" y="132.0" font-size="16" font-weight="400" fill="#435d72" text-anchor="middle">2,048 transitions</text>
+<path d="M727 112h38" fill="none" stroke="#748ea4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M756 107l9 5 -9 5z" fill="#748ea4" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="767" y="70" width="207" height="84" fill="#e2f6ef" stroke="#cddae6" stroke-width="1.5" rx="9"/>
+<text x="870.5" y="109.0" font-size="18" font-weight="700" fill="#067660" text-anchor="middle">PPO + V-trace</text>
+<text x="870.5" y="132.0" font-size="16" font-weight="400" fill="#435d72" text-anchor="middle">Policy and value</text>
+<path d="M870 154V202H130V156" fill="none" stroke="#067660" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M125 165l5 -10 5 10z" fill="#067660" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="500" y="231" font-size="17" font-weight="700" fill="#067660" text-anchor="middle">Updated policy weights return to the actors</text>
+</svg>

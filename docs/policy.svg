@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350" font-family="Arial, Helvetica, sans-serif">
+<title>Policy architecture for a single environment step</title>
+<rect width="1000" height="350" fill="#f5f8fb" rx="14"/>
+<text x="28" y="40" font-size="26" font-weight="700" fill="#102945" text-anchor="start">From camera pixels to an action</text>
+<text x="28" y="70" font-size="18" font-weight="400" fill="#435d72" text-anchor="start">The goal color comes from the image border. Both agents see the same inputs.</text>
+<rect x="26" y="150" width="142" height="80" fill="white" stroke="#cddae6" stroke-width="1.5" rx="9"/>
+<text x="97.0" y="187.0" font-size="18" font-weight="700" fill="#102945" text-anchor="middle">RGB image</text>
+<text x="97.0" y="210.0" font-size="16" font-weight="400" fill="#435d72" text-anchor="middle">64 × 64 × 3</text>
+<rect x="212" y="100" width="176" height="76" fill="white" stroke="#cddae6" stroke-width="1.5" rx="9"/>
+<text x="300.0" y="135.0" font-size="18" font-weight="700" fill="#102945" text-anchor="middle">IMPALA CNN</text>
+<text x="300.0" y="158.0" font-size="16" font-weight="400" fill="#435d72" text-anchor="middle">256 features</text>
+<rect x="212" y="208" width="176" height="76" fill="white" stroke="#cddae6" stroke-width="1.5" rx="9"/>
+<text x="300.0" y="243.0" font-size="18" font-weight="700" fill="#102945" text-anchor="middle">Border + MLP</text>
+<text x="300.0" y="266.0" font-size="16" font-weight="400" fill="#435d72" text-anchor="middle">32 features</text>
+<rect x="431" y="150" width="120" height="80" fill="white" stroke="#cddae6" stroke-width="1.5" rx="9"/>
+<text x="491.0" y="187.0" font-size="18" font-weight="700" fill="#102945" text-anchor="middle">Concat</text>
+<text x="491.0" y="210.0" font-size="16" font-weight="400" fill="#435d72" text-anchor="middle">288 total</text>
+<rect x="591" y="133" width="204" height="114" fill="#e2f6ef" stroke="#91cdbd" stroke-width="1.5" rx="9"/>
+<text x="693.0" y="187.0" font-size="18" font-weight="700" fill="#067660" text-anchor="middle">Recurrent core</text>
+<text x="693.0" y="210.0" font-size="16" font-weight="400" fill="#435d72" text-anchor="middle">Delayed or LSTM</text>
+<rect x="834" y="100" width="140" height="76" fill="#eaf1ff" stroke="#afc7f5" stroke-width="1.5" rx="9"/>
+<text x="904.0" y="135.0" font-size="18" font-weight="700" fill="#265bc0" text-anchor="middle">Policy</text>
+<text x="904.0" y="158.0" font-size="16" font-weight="400" fill="#435d72" text-anchor="middle">6 actions</text>
+<rect x="834" y="208" width="140" height="76" fill="#eaf1ff" stroke="#afc7f5" stroke-width="1.5" rx="9"/>
+<text x="904.0" y="243.0" font-size="18" font-weight="700" fill="#265bc0" text-anchor="middle">Value</text>
+<text x="904.0" y="266.0" font-size="16" font-weight="400" fill="#435d72" text-anchor="middle">1 estimate</text>
+<path d="M168 190H188V138H210" fill="none" stroke="#748ea4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M201 133l9 5 -9 5z" fill="#748ea4" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M188 190V246H210" fill="none" stroke="#748ea4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M201 241l9 5 -9 5z" fill="#748ea4" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M388 138H409V175H429" fill="none" stroke="#748ea4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M420 170l9 5 -9 5z" fill="#748ea4" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M388 246H409V205H429" fill="none" stroke="#748ea4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M420 200l9 5 -9 5z" fill="#748ea4" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M551 190H589" fill="none" stroke="#748ea4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M580 185l9 5 -9 5z" fill="#748ea4" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M795 190H814V138H832" fill="none" stroke="#748ea4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M823 133l9 5 -9 5z" fill="#748ea4" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M814 190V246H832" fill="none" stroke="#748ea4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M823 241l9 5 -9 5z" fill="#748ea4" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M740 247V284H646V249" fill="none" stroke="#067660" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M641 258l5 -10 5 10z" fill="#067660" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="693" y="311" font-size="16" font-weight="700" fill="#067660" text-anchor="middle">State for the next step</text>
+</svg>
