@@ -1,0 +1,7 @@
+implementation,observe_forward_backward_ms
+Sequential scan,793.2
+Scan unroll 8,315.6
+Scan unroll 16,298.9
+Chunk 32,109.8
+Chunk 64,87.3
+Chunk 128,81.6
